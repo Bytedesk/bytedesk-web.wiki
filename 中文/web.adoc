@@ -15,3 +15,22 @@ Version 1.1, 2019-01-10
 :sectlinks:
 :operation-curl-request-title: Example request
 :operation-http-response-title: Example response
+
+
+== 集成代码
+
+
+== 注册
+
+== 登录
+
+== 初始化
+
+=== 加载数据
+
+=== 添加订阅
+
+== 发送消息
+
+== 退出登录
+
